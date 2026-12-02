@@ -1,6 +1,6 @@
 # NoteTkr Privacy Policy
 
-Effective date: October 24, 2026
+Effective date: December 2, 2026
 
 NoteTkr is an iPhone app that records conversations and turns them into transcripts,
 summaries and to-dos on your iPhone. It is published by Carlos Mera
@@ -110,6 +110,14 @@ kind (recording, import or typed note) and a time.
 None of it is sent to us, and we cannot read it. Deleting notes does not reset your free notes.
 **Restore Purchases**, on the unlock screen and in **Settings → About**, asks the App Store to
 sync your purchases; NoteTkr does that only when you tap it.
+
+## Ratings and reviews
+
+NoteTkr may ask whether you would like to rate it, using Apple's standard rating prompt, and
+**Settings → About → Rate NoteTkr** opens the App Store's review page. A rating or review goes
+to the App Store only if you choose to give one; Apple handles it under its own terms and
+privacy policy. So that it asks rarely, NoteTkr keeps on your iPhone the app version and the
+time of its last request. That record is not sent to us.
 
 ## Downloading the AI models
 
