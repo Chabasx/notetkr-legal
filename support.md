@@ -1,7 +1,7 @@
 # NoteTkr Support
 
 NoteTkr records conversations on your iPhone and turns them into transcripts, summaries and
-to-dos with AI that runs on the iPhone.
+tasks with AI that runs on the iPhone.
 
 **Contact:** notetkr01@gmail.com. We usually answer within two business days. In NoteTkr,
 **Settings → Contact support** starts an email with your app version and build filled in.
@@ -41,18 +41,28 @@ turns on by itself once it is approved. For a refund, use Apple's Report a Probl
 (reportaproblem.apple.com).
 
 **Which iPhones does NoteTkr support?**
-iPhone 16 Pro, iPhone 16 Pro Max and newer: the iPhone 17 family, including iPhone Air and
-iPhone 17e, and later iPhones. NoteTkr's AI runs on the iPhone, and these are the models it is
-made for. iPhone 16, iPhone 16 Plus, iPhone 16e, iPhone 15 Pro and older iPhones are not
-supported. NoteTkr installs on any iPhone with iOS 26, but on those it opens on one screen, "This
-iPhone isn't supported", with "NoteTkr needs iPhone 16 Pro or newer. Its on-device AI can't run
-on this iPhone." It shows nothing else there: no notes, no free notes, no recording and nothing
-to buy. We would rather support fewer iPhones than offer an app that works only in part on other
-models. Nothing is downloaded on that iPhone, so you can simply delete NoteTkr from it.
+NoteTkr 1.5 and later run on iPhone 13 Pro, iPhone 14 or newer: iPhone 13 Pro and iPhone 13 Pro
+Max, every iPhone 14 and iPhone 15 (including the Plus and Pro models), every iPhone 16
+(including iPhone 16 Plus and iPhone 16e), the iPhone 17 family (including iPhone Air and
+iPhone 17e) and later iPhones. NoteTkr's AI runs on the iPhone and needs the 6 GB of memory or
+more these models have. iPhone 13, iPhone 13 mini, iPhone SE and older iPhones are not
+supported. On iPhone 13 Pro and on the iPhone 14 and iPhone 15 models, turning a recording into
+a transcript takes longer than on newer iPhones: up to about a third of the recording's length.
+NoteTkr 1.0 needs iPhone 16 Pro or newer, so it does not run on iPhone 15 Pro, iPhone 16,
+iPhone 16 Plus, iPhone 16e or older iPhones. NoteTkr installs on any iPhone with iOS 26, but on
+an iPhone it does not support it opens on one screen, "This iPhone isn't supported", with
+"NoteTkr needs iPhone 13 Pro, iPhone 14 or newer. Its on-device AI can't run on this iPhone."
+(NoteTkr 1.0 says "iPhone 16 Pro or newer" there). It
+shows nothing else there: no notes, no free notes, no recording and nothing to buy. We would
+rather support fewer iPhones than offer an app that works only in part on other models. Nothing is
+downloaded on that iPhone, so you can simply delete NoteTkr from it.
 
-**Why does NoteTkr download about 2.5 GB?**
+**Why does NoteTkr download about 1.8 GB?**
 The AI models run on your iPhone, so they are downloaded once after you agree to the model terms
-and choose Download now: about 713 MB for transcription and 1.7 GB for summaries and to-dos.
+and choose Download now: about 713 MB for transcription and 1.1 GB for summaries and tasks.
+These are the sizes from version 1.5. Version 1.0 uses a larger summaries model (1.7 GB, about
+2.5 GB in all); an iPhone that already has it keeps using it after updating and downloads nothing
+again.
 Speaker labels (32 MB) and search by meaning (212 MB) are optional. The download uses Wi-Fi unless
 you allow cellular. You can record before the download; those recordings are processed when it
 finishes.
