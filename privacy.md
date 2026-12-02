@@ -3,7 +3,7 @@
 Effective date: December 2, 2026
 
 NoteTkr is an iPhone app that records conversations and turns them into transcripts,
-summaries and to-dos on your iPhone. It is published by Carlos Mera
+summaries and tasks on your iPhone. It is published by Carlos Mera
 ("we", "us").
 Contact: notetkr01@gmail.com.
 
@@ -29,7 +29,7 @@ Contact: notetkr01@gmail.com.
 
 NoteTkr keeps the following in its storage on your iPhone:
 
-- your recordings, transcripts, summaries, decisions, to-dos, bookmarks, folders, tags and
+- your recordings, transcripts, summaries, decisions, tasks, bookmarks, folders, tags and
   categories, and the notes you write;
 - speaker labels and any names you give speakers;
 - your chat conversations with your notes;
@@ -203,9 +203,9 @@ to us is handled by Google LLC (Gmail), United States.
 
 ## Children
 
-NoteTkr is intended for people aged 13 and older. Between 13 and 17 you must have permission from
-a parent or legal guardian, who reviews and agrees to the End User License Agreement on your
-behalf. NoteTkr is not directed at children under 13, and we do not knowingly receive personal
+If you are under 18, you must have permission from a parent or legal guardian, who reviews and
+agrees to the End User License Agreement on your behalf. NoteTkr is not directed at children
+under 13, and we do not knowingly receive personal
 information from them. If we learn that a child under 13 has sent us a report or an email, we
 delete it, subject to any legal requirement to keep it; if you believe that has happened, contact
 us.
